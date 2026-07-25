@@ -12,6 +12,7 @@ Projeto desenvolvido utilizando uma ESP32 DevKit V1 e PlatformIO.
 ## Funcionamento
 
 Ao pressionar o botão conectado ao GPIO 15, o estado do LED conectado ao GPIO 2 é alternado.
+Como um interruptor.
 
 ## Tecnologias
 
